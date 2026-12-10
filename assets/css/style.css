@@ -49,11 +49,14 @@ body{background:var(--cream)}
 
 
 
-/* Original uploaded videos: served directly with no transcoding */
-.media-card video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#061f34}
-.news-video video{display:block;width:100%;height:auto;object-fit:contain;background:#071521}
-.news-video--landscape video{aspect-ratio:8/5}
+
+/* Temporary Vimeo embeds */
+.vimeo-embed{position:relative;width:100%;background:#061f34;overflow:hidden}
+.vimeo-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.vimeo-embed--company{aspect-ratio:16/9}
+.vimeo-embed--cctv2{aspect-ratio:8/5}
+.vimeo-embed--portrait{aspect-ratio:17/30;max-width:430px;margin:0 auto}
 .news-video--portrait{background:#071521}
-.news-video--portrait video{aspect-ratio:17/30;max-width:430px;margin:0 auto}
 .news-video--portrait .news-copy{background:#fff}
-@media(max-width:620px){.news-video--portrait video{max-width:100%}}
+.media-card .vimeo-embed{border-radius:inherit}
+@media(max-width:620px){.vimeo-embed--portrait{max-width:100%}}
