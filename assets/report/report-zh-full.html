@@ -1,0 +1,537 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>中国饮料市场反馈与产品定位报告</title><style>
+:root{
+  --bg:#f3f6f4; --card:#ffffff; --ink:#15231d; --muted:#66746d; --line:#dfe7e2;
+  --green:#1f6f50; --green2:#2f8a66; --mint:#dff1e8; --gold:#b68532; --sand:#f6eddd;
+  --navy:#263d52; --red:#a8483a; --shadow:0 10px 30px rgba(24,51,39,.08);
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.55}
+a{color:var(--green);text-decoration:none} a:hover{text-decoration:underline}
+.wrap{max-width:1240px;margin:auto;padding:0 28px 70px}
+.hero{margin:24px auto 18px;background:linear-gradient(135deg,#153d2d 0%,#1f6f50 65%,#347c62 100%);color:white;border-radius:24px;padding:44px 48px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.hero:after{content:"";position:absolute;width:420px;height:420px;border:80px solid rgba(255,255,255,.07);border-radius:50%;right:-140px;top:-190px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;opacity:.78}.hero h1{font-size:38px;line-height:1.13;margin:8px 0 14px;max-width:850px}.hero p{max-width:850px;font-size:17px;color:#e7f3ed;margin:0}.stamp{display:inline-flex;gap:10px;align-items:center;margin-top:22px;background:rgba(255,255,255,.12);padding:9px 14px;border:1px solid rgba(255,255,255,.18);border-radius:999px;font-size:13px}
+.nav{position:sticky;top:0;z-index:10;margin:0 auto 18px;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border:1px solid var(--line);box-shadow:0 4px 18px rgba(20,50,35,.05);border-radius:14px;padding:10px 14px;display:flex;gap:8px;flex-wrap:wrap}.nav a{font-size:12px;padding:7px 10px;border-radius:8px;color:#30483e}.nav a:hover{background:#eef5f1;text-decoration:none}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin:18px 0}.kpi{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow);min-height:126px}.kpi .n{font-size:31px;font-weight:800;color:var(--green);line-height:1}.kpi .l{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700;margin-top:10px}.kpi .s{font-size:12px;color:var(--muted);margin-top:5px}
+.section{margin-top:26px}.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin:0 0 12px}.section h2{font-size:25px;margin:0}.section .lead{color:var(--muted);max-width:760px;margin:5px 0 0}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}.card h3{margin:0 0 8px;font-size:17px}.card p{margin:6px 0;color:#43544c}.note{font-size:12px;color:var(--muted)}
+.chart-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}.chart-title{font-size:16px;font-weight:800}.chart-sub{font-size:12px;color:var(--muted);margin:3px 0 14px}.chart{width:100%;min-height:280px}.source{font-size:11px;color:#718078;margin-top:10px;border-top:1px solid #edf1ef;padding-top:9px}
+.badge{display:inline-block;padding:4px 9px;border-radius:999px;font-size:11px;font-weight:700}.high{background:#daf1e6;color:#185b42}.med{background:#f8edd5;color:#8a6423}.low{background:#f7dfda;color:#8c3c31}.tag{background:#edf5f1;color:#2d6651;border:1px solid #d8e9e1}
+.visit{border-left:4px solid var(--green);padding-left:15px}.visit b{display:block;margin-bottom:4px}.visit .imp{font-size:12px;color:#65736d;margin-top:7px}
+.insight{background:linear-gradient(135deg,#fff 0%,#f6fbf8 100%);border:1px solid #cfe3d8;border-radius:18px;padding:22px}.insight strong{color:var(--green)}
+.strategy{display:grid;grid-template-columns:1fr 1fr;gap:16px}.strategy .tier{border-radius:18px;padding:22px;border:1px solid var(--line);background:#fff}.strategy .tier:first-child{border-top:5px solid var(--green)}.strategy .tier:last-child{border-top:5px solid var(--gold)}.tier h3{margin:0}.tier .big{font-size:30px;font-weight:800;margin:6px 0}.tier ul{padding-left:18px;margin:10px 0}
+.matrix{width:100%;border-collapse:separate;border-spacing:0;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:white}.matrix th,.matrix td{padding:12px 13px;border-bottom:1px solid var(--line);text-align:left;font-size:13px}.matrix th{background:#f3f7f5;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#5d6c65}.matrix tr:last-child td{border-bottom:none}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.step{background:white;border:1px solid var(--line);border-radius:14px;padding:16px;position:relative}.step .num{width:28px;height:28px;border-radius:50%;background:var(--green);color:white;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12px;margin-bottom:10px}.step b{font-size:13px}.step p{font-size:11px;color:var(--muted);margin:5px 0}
+.quote{font-size:18px;font-weight:700;color:#244838;border-left:4px solid var(--gold);padding-left:18px;margin:12px 0}
+.callout{background:#183d2e;color:white;border-radius:18px;padding:24px}.callout h3{margin-top:0}.callout p{color:#dcebe4}.callout .quote{color:white;border-color:#e0bd6b}
+.sources{font-size:12px;color:#5d6c65}.sources li{margin-bottom:8px;word-break:break-word}
+.footer{margin-top:28px;color:#75827c;font-size:11px;text-align:center}
+.legend{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-top:7px}.dot{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:5px}
+@media(max-width:980px){.kpis{grid-template-columns:repeat(2,1fr)}.grid2,.grid3,.strategy{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.hero h1{font-size:31px}}@media(max-width:620px){.wrap{padding:0 13px 40px}.hero{padding:30px 24px}.kpis{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.nav{display:none}}
+@media print{body{background:white}.nav{display:none}.hero,.card,.chart-card,.kpi,.tier,.step{box-shadow:none}.wrap{max-width:none}.section{break-inside:avoid}.chart-card{break-inside:avoid}}
+</style>
+<style>
+.translated-report{max-width:1184px;margin:0 auto;padding:0 0 40px}
+.translated-report>h2{font-size:25px;margin:30px 0 12px;color:#15231d}
+.translated-report h3{font-size:18px;margin:24px 0 8px;color:#244838}
+.translated-report p{color:#43544c}
+.translated-report table{width:100%;border-collapse:separate;border-spacing:0;overflow:hidden;border:1px solid #dfe7e2;border-radius:14px;background:white;margin:14px 0 24px}
+.translated-report th,.translated-report td{padding:12px 13px;border-bottom:1px solid #dfe7e2;text-align:left;font-size:13px;vertical-align:top}
+.translated-report th{background:#f3f7f5;color:#5d6c65;font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+.translated-report tr:last-child td{border-bottom:none}
+.translated-report blockquote{font-size:18px;font-weight:700;color:#244838;border-left:4px solid #b68532;padding-left:18px;margin:16px 0}
+.translated-report hr{border:0;border-top:1px solid #dfe7e2;margin:32px 0}
+.translated-report ul,.translated-report ol{color:#43544c;padding-left:22px}
+@media(max-width:720px){.translated-report table{display:block;overflow-x:auto}.translated-report>h2{font-size:21px}}
+</style></head><body><div class="wrap"><header class="hero"><div class="eyebrow">中国市场进入 • 饮料策略</div><h1>中国饮料市场反馈与产品定位报告</h1><p>基于进博会买家对接、线下商超走访及市场研究的完整分析，并聚焦现有750ml瓶型的中国市场定位。</p><div class="stamp">2026 · Full translated report</div></header><div class="translated-report"><h2 id="1-执行摘要">1. 执行摘要</h2>
+<p>综合<strong>2026
+年中国国际进口博览会（CIIE）买家对接、线下超市走访以及近期饮料市场研究</strong>，可以对中国市场策略得出几个较为明确的结论。</p>
+<p>最明显的市场信号是：消费者和渠道更偏向<strong>更小、更方便的包装规格、更容易接受的价格，以及配方更简洁、更健康化的产品</strong>。果味气泡饮品本身与当前消费者对气泡、果味、天然和低糖饮品的兴趣方向一致。但现有的
+<strong>Tradition 750ml
+玻璃瓶存在明显的定位问题</strong>：瓶型、容量和整体视觉很容易让消费者乃至专业买家误认为它是葡萄酒或其他含酒精饮品。</p>
+<p>因此，750ml
+规格仍然有市场，尤其适合<strong>高端超市、分享场景、餐饮、礼品渠道以及
+Metro 等特定零售商</strong>，但它并不适合作为大众市场的主要规格。</p>
+<p>对于更广泛的中国市场拓展，建议采用<strong>双层产品策略</strong>：</p>
+<p>**核心消费规格：**约 250-375ml，必要时可延伸至
+500ml；产品外观应更加明确地体现“无酒精饮料”，同时保持有竞争力的价格。</p>
+<p>**高端 / 分享规格：**保留 Tradition
+750ml，用于精选的高端、礼赠、餐饮和分享场景，并通过更醒目的正面或辅助信息明确表达“无酒精气泡饮品”。</p>
+<hr />
+<h2 id="2-研究依据">2. 研究依据</h2>
+<p>本报告综合三类信息：</p>
+<table>
+<thead>
+<tr class="header">
+<th>信息来源</th>
+<th>可提供的信息</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>CIIE 买家对接记录</td>
+<td>来自 31 家中国零售商、平台、经销商和机构采购方的直接商业反馈</td>
+</tr>
+<tr class="even">
+<td>线下市场走访</td>
+<td>实际货架位置、竞品、包装、配料以及消费者实际看到的价格结构</td>
+</tr>
+<tr class="odd">
+<td>近期外部市场研究</td>
+<td>包装规格、健康化、减糖、天然成分、果汁和气泡饮品等更广泛趋势</td>
+</tr>
+</tbody>
+</table>
+<p>CIIE
+的反馈尤其有价值，因为它来自直接的商业洽谈，而不仅是宏观消费者研究。同时，单个买家的意见不能代表整个中国市场，因此需要通过线下走访和外部数据来验证这些反馈的方向是否具有普遍性。</p>
+<hr />
+<h2 id="3-ciie-买家反馈瓶型规格与价格">3. CIIE
+买家反馈：瓶型规格与价格</h2>
+<p>对接表共包含 <strong>31
+个商业联系人</strong>，覆盖超市、会员制仓储店、线上平台、跨境电商、国企内购平台、便利店和经销渠道。</p>
+<p>其中约有 <strong>14
+个联系人明确提出了瓶型和/或零售价偏好</strong>。</p>
+<p>其中最明显的共同点是：</p>
+<blockquote>
+<p><strong>凡是明确提出规格偏好的买家，都提到了 500ml
+或以下的规格。</strong></p>
+</blockquote>
+<p>只有少数买家同时提到 700-750ml 或 1L 等大规格。</p>
+<h3 id="代表性反馈">代表性反馈</h3>
+<table>
+<thead>
+<tr class="header">
+<th>渠道 / 买家</th>
+<th>参考偏好</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>无锡天惠</td>
+<td>300-500ml，RMB 3-20</td>
+</tr>
+<tr class="even">
+<td>美团小象超市</td>
+<td>375ml，最高约 RMB 39.9</td>
+</tr>
+<tr class="odd">
+<td>新疆友好</td>
+<td>偏好小瓶，对价格敏感</td>
+</tr>
+<tr class="even">
+<td>武商</td>
+<td>偏好小瓶；330ml 多联装</td>
+</tr>
+<tr class="odd">
+<td>安徽百大合家福</td>
+<td>小瓶，约 RMB 10</td>
+</tr>
+<tr class="even">
+<td>利群</td>
+<td>约 300ml / RMB 10</td>
+</tr>
+<tr class="odd">
+<td>景彤全球购</td>
+<td>330ml 易拉罐，RMB 10 以下</td>
+</tr>
+<tr class="even">
+<td>包钢内购</td>
+<td>350ml × 12 礼盒，含运费 RMB 130</td>
+</tr>
+<tr class="odd">
+<td>奥特乐</td>
+<td>330ml 约 RMB 10；750ml 无醇 ≤ RMB 50</td>
+</tr>
+<tr class="even">
+<td>哈尔滨中央红</td>
+<td>500ml 约 RMB 40</td>
+</tr>
+<tr class="odd">
+<td>永城金博大</td>
+<td>300-450ml RMB 29-39；700ml RMB 69-79</td>
+</tr>
+<tr class="even">
+<td>联华</td>
+<td>375ml ≤ RMB 20；750ml 约 RMB 60</td>
+</tr>
+<tr class="odd">
+<td>盒马</td>
+<td>250ml 无酒精约 RMB 7；550ml 分享型；750ml RMB 30-50</td>
+</tr>
+</tbody>
+</table>
+<p>不同渠道和定位的价格差异较大，但可以明显看出，<strong>日常消费的主流规格重心在
+500ml 以下</strong>。</p>
+<p>对于大众、折扣和传统商超渠道，<strong>250-375ml、RMB 7-20
+左右</strong>是一个重要参考区间。进口或高端定位可以支持更高的价格，但价格越高，消费者首次尝试的阻力也越大。</p>
+<p>对于 700-750ml 产品，买家反馈主要集中在<strong>RMB 30-60</strong>，而
+RMB 69-79 更适合礼赠场景。</p>
+<p>这些数字应该被视为<strong>市场测试参考，而不是最终零售价建议</strong>，因为后续仍需把到岸成本、经销商利润、零售商利润和进口相关成本纳入计算。</p>
+<hr />
+<h2 id="4-线下超市走访发现">4. 线下超市走访发现</h2>
+<h3 id="olé">Olé</h3>
+<p>一个非常重要的现象是：在 Olé，一款与 Tradition
+类似的产品被摆放在<strong>酒类区域</strong>。</p>
+<p>这与 CIIE 上反复出现的情况一致：当买家和消费者看到 <strong>750ml
+玻璃气泡瓶</strong>时，很多人第一反应是“这是酒”。</p>
+<p>现场往往需要进一步解释，它实际上是一款<strong>无酒精气泡饮品</strong>。</p>
+<p>这说明问题不仅仅是消费者“不熟悉这个品牌”，而是瓶型本身使用了大量与葡萄酒、起泡酒相似的视觉语言。</p>
+<p>对中国市场来说，这是一个非常重要的定位问题。</p>
+<p>如果消费者认为产品含酒精，可能会：</p>
+<ul>
+<li>在寻找果汁时直接忽略它；</li>
+<li>把价格与葡萄酒而不是软饮料进行比较；</li>
+<li>错误理解产品的消费场景；</li>
+<li>无法感知其健康或家庭消费属性。</li>
+</ul>
+<p>因此，中国市场上的包装和终端传播必须让消费者<strong>第一时间明确这是无酒精气泡饮品</strong>，而不是依赖销售人员解释。</p>
+<h3 id="久光">久光</h3>
+<p>在久光走访时没有看到非常接近的同类产品。</p>
+<p>这说明 750ml
+无酒精气泡果味饮品仍然属于相对细分的品类，而并非所有高端超市都已经形成成熟货架。</p>
+<h3 id="citysuper">CitySuper</h3>
+<p>CitySuper 则给出了相反信号：店内存在<strong>多款类似的 750ml
+无酒精气泡饮品</strong>。</p>
+<p>这说明该规格确实存在市场。</p>
+<p>但 CitySuper 的商品环境也说明，这类规格更接近：</p>
+<p><strong>高端 + 进口 + 分享 / 场景型消费</strong></p>
+<p>而不是大众日常饮料。</p>
+<p>因此，CitySuper 支持保留 Tradition 750ml 作为中国市场的高端
+SKU，同时也并不否定“更小规格更适合广泛铺货”的买家反馈。</p>
+<h3 id="山姆会员店与-costco">山姆会员店与 Costco</h3>
+<p>会员制仓储店的走访显示出另一个重要趋势。</p>
+<p>许多饮品强调：</p>
+<ul>
+<li>相对简洁的配料表；</li>
+<li>更少添加物；</li>
+<li>天然水果原料；</li>
+<li>健康化定位；</li>
+<li>山楂、石榴、青柠等水果饮品；</li>
+<li>部分产品的保质期相对较短。</li>
+</ul>
+<p>这里的重点并不是建议主动缩短保质期。</p>
+<p>更重要的信号是：当“健康 /
+天然”逻辑可信时，消费者越来越愿意接受<strong>加工更少或配方更简单的产品</strong>。</p>
+<p>这一方向对产品策略非常重要。</p>
+<hr />
+<h2 id="5-外部市场数据与线下发现基本一致">5.
+外部市场数据与线下发现基本一致</h2>
+<p>CIIE 反馈和线下走访与近期中国市场研究整体一致。</p>
+<h3 id="更小更便携的规格">更小、更便携的规格</h3>
+<p>2026 年一项中国包装饮料消费者调查显示，<strong>300-500ml
+是最受欢迎的规格，占 38%</strong>，而 550-750ml 占 27%。</p>
+<p>Euromonitor
+同样指出，中国无酒精饮料包装正在向<strong>更小、更方便、单人消费型规格</strong>发展，反映了便携性和份量控制需求。</p>
+<p>这与 CIIE 买家倾向 <strong>250-500ml</strong> 的反馈高度一致。</p>
+<h3 id="健康减糖与更简洁的配方">健康、减糖与更简洁的配方</h3>
+<p>中国饮料市场的健康化趋势已经非常明确。</p>
+<p>USDA 报告指出，中国饮料市场在 <strong>2024 年超过 1700
+亿美元</strong>，需求越来越偏向低糖及其他健康导向产品。尤其值得注意的是，线下零售仍占饮料销售的约
+<strong>90.6%</strong>，因此线下商超观察具有较高参考价值。</p>
+<p>Mintel 2026
+年关于中国无酒精饮料的研究进一步指出，消费者越来越关注<strong>甜味来源、天然成分、天然加工方式以及营养价值</strong>，而不仅仅是“零糖”。天然和低糖产品对中高收入消费者尤其有吸引力。</p>
+<p>Euromonitor
+也指出，传统高糖果汁正在受到<strong>更简洁、更天然果汁</strong>需求的挑战，100%
+果汁和 NFC 果汁因此更具吸引力。</p>
+<p>这些趋势与山姆和 Costco 观察到的商品方向基本一致。</p>
+<h3 id="气泡饮品仍然具有吸引力">气泡饮品仍然具有吸引力</h3>
+<p>气泡饮品显然不是边缘品类。</p>
+<p>KPMG 中国消费者数据中，果汁 / 蔬菜汁饮品偏好为
+<strong>30.8%</strong>，碳酸饮料为 30.5%，气泡水为 23.6%。</p>
+<p>Mintel
+还指出，<strong>含果汁的气泡饮品正在获得更广泛的主流接受度</strong>，而天然成分和健康利益点是吸引消费者的重要方式。</p>
+<p>因此，果味气泡饮品这一产品概念与市场方向本身是匹配的。</p>
+<p>真正需要解决的是<strong>规格、定位和价格</strong>，而不是“气泡”这个概念。</p>
+<hr />
+<h2 id="6-主要市场结论">6. 主要市场结论</h2>
+<h3 id="结论-1--应评估小瓶作为中国市场主力规格">结论 1 —
+应评估小瓶作为中国市场主力规格</h3>
+<p>买家访谈和外部数据最一致的结论，是消费者更偏好方便、单人消费的包装。</p>
+<p>因此，应认真评估 <strong>250ml、330ml 或 375ml</strong> 规格。</p>
+<p>其中 330-375ml 特别值得考虑，因为它可以：</p>
+<ul>
+<li>更符合中国主流饮料消费习惯；</li>
+<li>降低单次购买的绝对价格；</li>
+<li>降低首次尝试门槛；</li>
+<li>弱化“像葡萄酒”的印象；</li>
+<li>更适合便利店、电商和单人饮用；</li>
+<li>更容易开发会员店多联装。</li>
+</ul>
+<p>500-550ml 也可以作为大份单人装或小型分享装的补充。</p>
+<h3 id="结论-2--价格必须有利于首次尝试">结论 2 —
+价格必须有利于首次尝试</h3>
+<p>品牌在中国市场尚未形成广泛认知。</p>
+<p>因此，第一次购买时的绝对价格非常关键。</p>
+<p>CIIE 反馈显示，一个大众与高端之间的参考区间是：</p>
+<p><strong>250-375ml：约 RMB 7-20</strong></p>
+<p>进口、高端定位可以支持更高价格，但小瓶价格过高会显著增加首次尝试阻力。</p>
+<p>初期目标应该是：</p>
+<blockquote>
+<p><strong>让第一次购买足够容易，使消费者愿意尝试一个尚不熟悉的加拿大饮料品牌。</strong></p>
+</blockquote>
+<p>当品牌认知提高后，再争取更高的溢价空间。</p>
+<h3 id="结论-3--750ml-应保留但需要改变角色">结论 3 — 750ml
+应保留，但需要改变角色</h3>
+<p>现有信息<strong>并不支持放弃 Tradition 750ml</strong>。</p>
+<p>这个规格显然存在市场。</p>
+<p>CitySuper 有类似产品，Metro
+买家也对这种瓶型表现出兴趣，并且已经寄送相关样品。</p>
+<p>750ml 更适合的定位是：</p>
+<p><strong>高端超市 + 分享 + 餐饮 + 礼赠 + 特殊场景</strong></p>
+<p>而不是日常单人饮用。</p>
+<p>根据 CIIE 买家反馈，<strong>RMB 30-50</strong>
+是许多渠道值得测试的区间，更高端渠道可测试约 RMB 60，RMB 69-79
+更适合礼赠。</p>
+<p>最终价格仍取决于完整的到岸成本模型。</p>
+<hr />
+<h2 id="7-tradition-的核心问题是产品定位">7. Tradition
+的核心问题是产品定位</h2>
+<p>CIIE 上最重要的定性反馈之一，是反复出现的一句话：</p>
+<blockquote>
+<p><strong>“这是酒吗？”</strong></p>
+</blockquote>
+<p>这个问题不仅来自普通消费者，也来自专业买家。</p>
+<p>Olé 的货架观察进一步验证了同样的问题。</p>
+<p>因此，中国市场的包装与传播必须让消费者第一时间明白产品属于什么类别。</p>
+<p>核心信息应突出：</p>
+<p><strong>无酒精</strong><br />
+<strong>气泡苹果 / 果味饮品</strong><br />
+<strong>加拿大原产</strong></p>
+<p>中文信息也应在视觉上足够突出。</p>
+<p>目标是让消费者在<strong>两三秒内理解产品</strong>。</p>
+<p>如果每次都需要人工解释，说明包装和终端传播没有完成应有的销售功能。</p>
+<hr />
+<h2 id="8-清洁标签可以成为重要定位平台">8.
+“清洁标签”可以成为重要定位平台</h2>
+<p>山姆、Costco 的走访、CIIE
+反馈以及外部市场研究都显示，以下方向存在机会：</p>
+<p><strong>天然成分 + 减少不必要添加物 + 少糖 / 无添加糖 + 水果来源 +
+加拿大原产</strong></p>
+<p>这可能比单纯强调“气泡”更具差异化价值。</p>
+<p>但所有营销宣称都必须建立在每个 SKU 的实际配方基础上。</p>
+<p>例如：</p>
+<p>“无添加糖”<br />
+“无防腐剂”<br />
+“100% 果汁”<br />
+“天然”<br />
+“无添加物”</p>
+<p>只有在实际配方和中国标签法规允许的情况下才能使用。</p>
+<p>因此，11 个 SKU 应分别审核，而不应统一套用同一套宣称。</p>
+<hr />
+<h2 id="9-建议的中国市场产品架构">9. 建议的中国市场产品架构</h2>
+<p>不建议用一个瓶型覆盖所有渠道。</p>
+<table>
+<thead>
+<tr class="header">
+<th>产品角色</th>
+<th>建议规格</th>
+<th>定位</th>
+<th>建议测试价格</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>核心尝试 / 日常</td>
+<td>250-375ml</td>
+<td>健康、清爽、加拿大气泡果味饮品</td>
+<td>RMB 7-20</td>
+</tr>
+<tr class="even">
+<td>高端单人装</td>
+<td>330-500ml</td>
+<td>进口 / 天然 / 高端</td>
+<td>RMB 15-30+，视渠道而定</td>
+</tr>
+<tr class="odd">
+<td>分享 / 高端</td>
+<td>Tradition 750ml</td>
+<td>餐桌、社交场景、高端超市</td>
+<td>RMB 30-60</td>
+</tr>
+<tr class="even">
+<td>礼赠</td>
+<td>700-750ml 或多瓶礼盒</td>
+<td>加拿大高端礼赠</td>
+<td>RMB 60+，视组合而定</td>
+</tr>
+<tr class="odd">
+<td>会员店</td>
+<td>小瓶多联装</td>
+<td>性价比 + 健康 + 简洁配料</td>
+<td>根据山姆 / Costco 模式进一步设计</td>
+</tr>
+</tbody>
+</table>
+<p>以上价格属于<strong>市场验证区间，而不是最终定价建议</strong>。</p>
+<hr />
+<h2 id="10-渠道启示">10. 渠道启示</h2>
+<p><strong>Metro</strong> 目前是现有 Tradition
+规格最值得跟进的渠道之一。买家已经表达兴趣，并且已经寄样，应继续积极跟进。</p>
+<p><strong>Olé /
+华润万家</strong>拥有高端进口商品客群，仍然具有吸引力。但需要解决两个问题：价格对标，以及当前瓶型过于“像酒”的定位问题。</p>
+<p><strong>CitySuper</strong> 验证了 750ml
+高端品类确实存在，后续应重点记录其竞品品牌、零售价、口味和包装。</p>
+<p><strong>山姆和 Costco</strong>
+更适合围绕简洁配料、天然水果、健康和性价比构建产品逻辑。未来小瓶多联装可能比单纯依赖
+750ml 更适合这类渠道。</p>
+<p><strong>盒马、联华等主流高端超市</strong>提供中间型机会，但买家反馈同样说明，更小规格和更低的绝对价格有利于扩大机会。</p>
+<p><strong>跨境电商与线上平台</strong>可以在大规模线下铺货之前作为补充测试渠道，但产品定位问题仍需同步解决。</p>
+<hr />
+<h2 id="11-如果必须保留现有-750ml-瓶型和正面标签">11. 如果必须保留现有
+750ml 瓶型和正面标签</h2>
+<p>即使 <strong>750ml
+玻璃瓶和现有主标签不能改变</strong>，产品仍然可以在中国销售。但不应把它当作普通日常果汁，而应定位为<strong>用于分享、用餐、庆祝和礼赠的高端无酒精气泡饮品</strong>。</p>
+<p>主要问题在于消费者对品类的识别。CIIE
+和门店走访都证明，类似葡萄酒的外观会让消费者和买家先入为主地认为它含酒精。如果正面标签不改变，就必须通过零售环境和辅助传播纠正这种误解。</p>
+<h3 id="111-把像酒转化为高端优势">11.1 把“像酒”转化为高端优势</h3>
+<p>现有瓶型已经在传递：</p>
+<ul>
+<li>高端感；</li>
+<li>庆祝感；</li>
+<li>餐桌感；</li>
+<li>礼赠感；</li>
+<li>分享属性；</li>
+<li>成年人社交场景。</li>
+</ul>
+<p>与其试图让 750ml 像日常果汁，不如将其定位为：</p>
+<blockquote>
+<p><strong>适用于用餐、聚会、庆祝和礼赠的高端无酒精气泡果味饮品。</strong></p>
+</blockquote>
+<p>这样可以明确瓶型角色，并与普通果汁和汽水区分开。</p>
+<h3 id="112-让无酒精信息第一时间可见">11.2
+让“无酒精”信息第一时间可见</h3>
+<p>如果正面标签不能改变，可以通过以下方式明确品类：</p>
+<ul>
+<li>合规的中文背标 / 进口标签；</li>
+<li>货架提示牌和价签旁提示；</li>
+<li>在允许情况下使用瓶颈吊牌；</li>
+<li>陈列卡；</li>
+<li>礼盒或外箱；</li>
+<li>电商标题与主图；</li>
+<li>试饮台标识；</li>
+<li>零售商商品描述。</li>
+</ul>
+<p>消费者核心信息应尽量简单：<strong>无酒精气泡果味饮品</strong>。最终中文产品名称仍需根据每个配方对应的法规名称确认。</p>
+<p>消费者应在几秒内明白产品是“气泡 + 无酒精”。</p>
+<h3 id="113-控制货架位置">11.3 控制货架位置</h3>
+<p>优先建议摆放在：</p>
+<ol type="1">
+<li>高端进口无酒精饮品；</li>
+<li>气泡果汁 / 气泡果味饮品；</li>
+<li>高端果汁；</li>
+<li>节庆 / 庆祝饮品；</li>
+<li>家庭分享饮品；</li>
+<li>节日礼赠陈列。</li>
+</ol>
+<p>在可能的情况下，产品<strong>不应直接放在酒类货架内部</strong>，否则会进一步强化
+Olé 和 CIIE 已经出现的误解。</p>
+<p>如果零售商因为瓶型原因坚持放在葡萄酒附近，就必须通过明显的“无酒精”货架信息进行补充说明。</p>
+<h3 id="114-聚焦分享和场景型消费">11.4 聚焦分享和场景型消费</h3>
+<p>当 750ml 被定义为“分享瓶”时，这个容量更容易被消费者理解。</p>
+<p>建议场景包括：</p>
+<ul>
+<li>家庭用餐；</li>
+<li>朋友聚餐；</li>
+<li>节日聚会；</li>
+<li>派对；</li>
+<li>庆祝；</li>
+<li>餐厅 / 餐桌服务；</li>
+<li>商务招待；</li>
+<li>高端礼赠；</li>
+<li>想要节庆感但不想饮酒的场景。</li>
+</ul>
+<p>这样 750ml 会显得合理，而不是“太大”。</p>
+<h3 id="115-强化试饮">11.5 强化试饮</h3>
+<p>对于这种规格，试饮尤其重要，因为消费者既需要理解<strong>味道</strong>，也需要理解<strong>品类</strong>。</p>
+<p>一个简单的试饮话术可以是：</p>
+<blockquote>
+<p><strong>这是一款加拿大无酒精气泡果味饮品。外观看起来像起泡酒，但不含酒精。</strong></p>
+</blockquote>
+<p>适合开展试饮的场景包括高端超市、展会、经销商活动、节日促销、餐厅和酒店。</p>
+<h3 id="116-利用二次包装解释产品">11.6 利用二次包装解释产品</h3>
+<p>如果主标签不能改变，二次包装的重要性会明显提高。</p>
+<p>礼盒、展示箱、套筒或瓶颈卡可以突出：</p>
+<ul>
+<li>无酒精；</li>
+<li>气泡果味饮品；</li>
+<li>加拿大原产；</li>
+<li>口味；</li>
+<li>消费场景；</li>
+<li>合规的配料 / 健康信息。</li>
+</ul>
+<p>三瓶礼盒尤其适合高端和节日定位。</p>
+<h3 id="117-采用高端价格策略而不是大众价格策略">11.7
+采用高端价格策略，而不是大众价格策略</h3>
+<p>750ml 不应被迫与 RMB 7-20 的单人小瓶饮料直接竞争。</p>
+<p>根据 CIIE 反馈，合理的初始测试区间是：</p>
+<p><strong>750ml：RMB 30-50</strong></p>
+<p>在更强的高端渠道，可以尝试 <strong>RMB 50-60</strong>。</p>
+<p>可测试的具体价位包括 RMB 39.9、RMB 49.9 和 RMB 59.9。</p>
+<p>这些价格属于测试点，不是最终建议售价。</p>
+<h3 id="118-优先选择适合这种瓶型的渠道">11.8
+优先选择适合这种瓶型的渠道</h3>
+<p>优先渠道包括：</p>
+<ul>
+<li>Metro；</li>
+<li>CitySuper 类型的高端超市；</li>
+<li>高端进口食品店；</li>
+<li>酒店和餐厅；</li>
+<li>礼赠渠道；</li>
+<li>节日和庆祝促销；</li>
+<li>精选电商渠道；</li>
+<li>专营进口高端饮品的经销商。</li>
+</ul>
+<p>更具挑战性的渠道包括便利店、折扣超市以及由小瓶低价饮料主导的冲动消费场景。</p>
+<p>因此，750ml 应被视为<strong>选择性高端
+SKU</strong>，而不是覆盖所有中国渠道的唯一产品。</p>
+<h3 id="119-建议的买家沟通话术">11.9 建议的买家沟通话术</h3>
+<p>可以使用以下简洁表述：</p>
+<blockquote>
+<p><strong>这款产品提供了类似起泡酒的视觉体验和社交场景，但它是一款无酒精气泡果味饮品，适合家庭用餐、庆祝、礼赠以及希望选择高端无酒精选项的消费者。</strong></p>
+</blockquote>
+<p>这样可以把“像酒”的弱点直接转化为定位优势。</p>
+<h3 id="1110-标签与法规考虑">11.10 标签与法规考虑</h3>
+<p>保留现有正面主标签<strong>并不意味着可以不使用合规的中文标签</strong>。</p>
+<p>在中国销售的进口预包装食品仍需满足适用的中文标签要求。新的 <strong>GB
+7718-2025</strong> 以及更新后的食品标签监督管理措施将于 <strong>2027 年
+3 月 16 日</strong>生效。考虑到商业上市可能延续到 2027
+年，建议现在就按照新规则检查中文标签，以避免产品上市后不久再次改版。</p>
+<p>实际操作中，可以继续保留现有正面标签作为主要视觉识别，同时通过合规中文标签和辅助传播明确产品类别。最终文字仍需根据实际配方及适用产品标准审核后再印刷。</p>
+<h3 id="1111-一句话概括-750ml-策略">11.11 一句话概括 750ml 策略</h3>
+<blockquote>
+<p><strong>保留现有 750ml
+作为高端分享和庆祝型产品，但必须配合非常清晰的“无酒精”品类传播、正确货架位置、积极试饮、高端渠道以及经过测试的价格。</strong></p>
+</blockquote>
+<hr />
+<h2 id="12-建议的下一步">12. 建议的下一步</h2>
+<p>不应仅凭现有 Tradition 750ml 就决定大规模中国市场上市。</p>
+<p>下一阶段建议进行结构化市场测试：</p>
+<p><strong>现有 Tradition 750ml</strong> 与 <strong>250-375ml
+小规格概念</strong>进行对比，测试价格、正面标签信息、健康宣称、口味偏好和购买意愿。</p>
+<p>应继续密切跟进 Metro 对现有瓶型样品的反馈。</p>
+<p>同时，建议把在 <strong>CitySuper、山姆、Costco 和
+Olé</strong>观察到的竞品按瓶型、配料、保质期、零售价、原产国和产品定位进行系统记录。</p>
+<p>这样可以从“总体市场反馈”进一步发展成更精确的<strong>中国 SKU
+与定价策略</strong>。</p>
+<hr />
+<h2 id="结论">结论</h2>
+<p>研究并不表明这个产品概念不适合中国市场。</p>
+<p>事实上，<strong>气泡果味饮品、天然成分、减糖和健康化产品都符合当前消费趋势</strong>。</p>
+<p>真正需要解决的问题是：<strong>如何为中国市场包装和定位这个产品概念</strong>。</p>
+<p>当前信息显示：</p>
+<ul>
+<li>**气泡概念：**正面。</li>
+<li>**口味反馈：**正面。</li>
+<li>**天然 / 简洁配方定位：**有吸引力。</li>
+<li>**加拿大原产：**具备高端差异化价值。</li>
+<li>**750ml 瓶型：**可行，但更适合高端 / 分享定位。</li>
+<li>**750ml 视觉：**目前仍太容易被误认为酒类。</li>
+<li>**小规格机会：**明显。</li>
+<li>**价格敏感度：**较高。</li>
+</ul>
+<p>因此，最有潜力的方向不是完全替换
+Tradition，而是建立一个<strong>适合中国市场的产品组合</strong>：由更小、明确无酒精、价格更容易接受的规格承担首次尝试和销量，同时由
+Tradition 750ml 承担更高端、更场景化的角色。</p>
+<hr />
+<h2 id="核心战略洞察">核心战略洞察</h2>
+<p>综合三类信息后，最重要的结论是：<strong>问题并不在于中国消费者是否会接受气泡果味饮品——这个品类本身是有市场的。真正的问题是，现有
+750ml、类似葡萄酒的包装是否能够正确传达消费场景和价值主张。</strong></p>
+</div><div class="footer">Translated website version · December 2026</div></div></body></html>

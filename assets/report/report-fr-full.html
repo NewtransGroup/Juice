@@ -1,0 +1,762 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rapport sur les retours du marché chinois des boissons et le positionnement produit</title><style>
+:root{
+  --bg:#f3f6f4; --card:#ffffff; --ink:#15231d; --muted:#66746d; --line:#dfe7e2;
+  --green:#1f6f50; --green2:#2f8a66; --mint:#dff1e8; --gold:#b68532; --sand:#f6eddd;
+  --navy:#263d52; --red:#a8483a; --shadow:0 10px 30px rgba(24,51,39,.08);
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Segoe UI,Arial,sans-serif;line-height:1.55}
+a{color:var(--green);text-decoration:none} a:hover{text-decoration:underline}
+.wrap{max-width:1240px;margin:auto;padding:0 28px 70px}
+.hero{margin:24px auto 18px;background:linear-gradient(135deg,#153d2d 0%,#1f6f50 65%,#347c62 100%);color:white;border-radius:24px;padding:44px 48px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.hero:after{content:"";position:absolute;width:420px;height:420px;border:80px solid rgba(255,255,255,.07);border-radius:50%;right:-140px;top:-190px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;opacity:.78}.hero h1{font-size:38px;line-height:1.13;margin:8px 0 14px;max-width:850px}.hero p{max-width:850px;font-size:17px;color:#e7f3ed;margin:0}.stamp{display:inline-flex;gap:10px;align-items:center;margin-top:22px;background:rgba(255,255,255,.12);padding:9px 14px;border:1px solid rgba(255,255,255,.18);border-radius:999px;font-size:13px}
+.nav{position:sticky;top:0;z-index:10;margin:0 auto 18px;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border:1px solid var(--line);box-shadow:0 4px 18px rgba(20,50,35,.05);border-radius:14px;padding:10px 14px;display:flex;gap:8px;flex-wrap:wrap}.nav a{font-size:12px;padding:7px 10px;border-radius:8px;color:#30483e}.nav a:hover{background:#eef5f1;text-decoration:none}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin:18px 0}.kpi{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--shadow);min-height:126px}.kpi .n{font-size:31px;font-weight:800;color:var(--green);line-height:1}.kpi .l{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:700;margin-top:10px}.kpi .s{font-size:12px;color:var(--muted);margin-top:5px}
+.section{margin-top:26px}.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin:0 0 12px}.section h2{font-size:25px;margin:0}.section .lead{color:var(--muted);max-width:760px;margin:5px 0 0}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}.card h3{margin:0 0 8px;font-size:17px}.card p{margin:6px 0;color:#43544c}.note{font-size:12px;color:var(--muted)}
+.chart-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}.chart-title{font-size:16px;font-weight:800}.chart-sub{font-size:12px;color:var(--muted);margin:3px 0 14px}.chart{width:100%;min-height:280px}.source{font-size:11px;color:#718078;margin-top:10px;border-top:1px solid #edf1ef;padding-top:9px}
+.badge{display:inline-block;padding:4px 9px;border-radius:999px;font-size:11px;font-weight:700}.high{background:#daf1e6;color:#185b42}.med{background:#f8edd5;color:#8a6423}.low{background:#f7dfda;color:#8c3c31}.tag{background:#edf5f1;color:#2d6651;border:1px solid #d8e9e1}
+.visit{border-left:4px solid var(--green);padding-left:15px}.visit b{display:block;margin-bottom:4px}.visit .imp{font-size:12px;color:#65736d;margin-top:7px}
+.insight{background:linear-gradient(135deg,#fff 0%,#f6fbf8 100%);border:1px solid #cfe3d8;border-radius:18px;padding:22px}.insight strong{color:var(--green)}
+.strategy{display:grid;grid-template-columns:1fr 1fr;gap:16px}.strategy .tier{border-radius:18px;padding:22px;border:1px solid var(--line);background:#fff}.strategy .tier:first-child{border-top:5px solid var(--green)}.strategy .tier:last-child{border-top:5px solid var(--gold)}.tier h3{margin:0}.tier .big{font-size:30px;font-weight:800;margin:6px 0}.tier ul{padding-left:18px;margin:10px 0}
+.matrix{width:100%;border-collapse:separate;border-spacing:0;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:white}.matrix th,.matrix td{padding:12px 13px;border-bottom:1px solid var(--line);text-align:left;font-size:13px}.matrix th{background:#f3f7f5;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#5d6c65}.matrix tr:last-child td{border-bottom:none}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.step{background:white;border:1px solid var(--line);border-radius:14px;padding:16px;position:relative}.step .num{width:28px;height:28px;border-radius:50%;background:var(--green);color:white;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12px;margin-bottom:10px}.step b{font-size:13px}.step p{font-size:11px;color:var(--muted);margin:5px 0}
+.quote{font-size:18px;font-weight:700;color:#244838;border-left:4px solid var(--gold);padding-left:18px;margin:12px 0}
+.callout{background:#183d2e;color:white;border-radius:18px;padding:24px}.callout h3{margin-top:0}.callout p{color:#dcebe4}.callout .quote{color:white;border-color:#e0bd6b}
+.sources{font-size:12px;color:#5d6c65}.sources li{margin-bottom:8px;word-break:break-word}
+.footer{margin-top:28px;color:#75827c;font-size:11px;text-align:center}
+.legend{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-top:7px}.dot{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:5px}
+@media(max-width:980px){.kpis{grid-template-columns:repeat(2,1fr)}.grid2,.grid3,.strategy{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.hero h1{font-size:31px}}@media(max-width:620px){.wrap{padding:0 13px 40px}.hero{padding:30px 24px}.kpis{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.nav{display:none}}
+@media print{body{background:white}.nav{display:none}.hero,.card,.chart-card,.kpi,.tier,.step{box-shadow:none}.wrap{max-width:none}.section{break-inside:avoid}.chart-card{break-inside:avoid}}
+</style>
+<style>
+.translated-report{max-width:1184px;margin:0 auto;padding:0 0 40px}
+.translated-report>h2{font-size:25px;margin:30px 0 12px;color:#15231d}
+.translated-report h3{font-size:18px;margin:24px 0 8px;color:#244838}
+.translated-report p{color:#43544c}
+.translated-report table{width:100%;border-collapse:separate;border-spacing:0;overflow:hidden;border:1px solid #dfe7e2;border-radius:14px;background:white;margin:14px 0 24px}
+.translated-report th,.translated-report td{padding:12px 13px;border-bottom:1px solid #dfe7e2;text-align:left;font-size:13px;vertical-align:top}
+.translated-report th{background:#f3f7f5;color:#5d6c65;font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+.translated-report tr:last-child td{border-bottom:none}
+.translated-report blockquote{font-size:18px;font-weight:700;color:#244838;border-left:4px solid #b68532;padding-left:18px;margin:16px 0}
+.translated-report hr{border:0;border-top:1px solid #dfe7e2;margin:32px 0}
+.translated-report ul,.translated-report ol{color:#43544c;padding-left:22px}
+@media(max-width:720px){.translated-report table{display:block;overflow-x:auto}.translated-report>h2{font-size:21px}}
+</style></head><body><div class="wrap"><header class="hero"><div class="eyebrow">Entrée sur le marché chinois • Stratégie boissons</div><h1>Rapport sur les retours du marché chinois des boissons et le positionnement produit</h1><p>Analyse complète des retours acheteurs CIIE, des visites de magasins et des implications de positionnement pour les boissons pétillantes aux fruits.</p><div class="stamp">2026 · Full translated report</div></header><div class="translated-report"><h2 id="1-résumé-exécutif">1. Résumé exécutif</h2>
+<p>Les éléments combinés provenant des <strong>rencontres acheteurs de
+la CIIE 2026, des visites de supermarchés hors ligne en Chine et des
+recherches récentes sur le marché des boissons</strong> conduisent à
+plusieurs conclusions claires pour la stratégie de marché en Chine.</p>
+<p>Le signal le plus net du marché va vers <strong>des formats plus
+petits et pratiques, des prix accessibles et des formulations perçues
+comme plus simples et plus saines</strong>. Les boissons pétillantes à
+base de fruits sont cohérentes avec l'intérêt actuel des consommateurs
+pour les boissons pétillantes, fruitées, naturelles et moins sucrées.
+Cependant, la <strong>bouteille Tradition actuelle de 750 ml en verre
+pose un problème de positionnement</strong> : sa forme, son volume et sa
+présentation amènent facilement les consommateurs, et même des acheteurs
+professionnels, à la prendre pour du vin ou une autre boisson
+alcoolisée.</p>
+<p>Le format 750 ml conserve donc un rôle, notamment dans les
+<strong>supermarchés premium, les occasions de partage, la restauration,
+les cadeaux et certains détaillants tels que Metro</strong>, mais il
+semble moins adapté comme format principal pour le marché de masse.</p>
+<p>Pour un développement plus large en Chine, l'approche recommandée est
+une <strong>stratégie produit à deux niveaux</strong> :</p>
+<p><strong>Format principal de consommation :</strong> environ 250-375
+ml, éventuellement jusqu'à 500 ml, avec une apparence plus clairement
+non alcoolisée et un prix compétitif.</p>
+<p><strong>Format premium / à partager :</strong> conserver la bouteille
+Tradition 750 ml pour certaines occasions premium, cadeaux, repas et
+partage, avec une communication beaucoup plus visible indiquant qu'il
+s'agit d'une boisson pétillante sans alcool.</p>
+<hr />
+<h2 id="2-base-de-lanalyse">2. Base de l'analyse</h2>
+<p>Cette évaluation combine trois sources d'information :</p>
+<table>
+<thead>
+<tr class="header">
+<th>Source</th>
+<th>Ce qu'elle nous apporte</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Fiches de mise en relation CIIE</td>
+<td>Retours directs de 31 détaillants, plateformes, distributeurs et
+acheteurs institutionnels chinois</td>
+</tr>
+<tr class="even">
+<td>Visites de magasins</td>
+<td>Positionnement réel en rayon, produits concurrents, emballages,
+ingrédients et architecture des prix visibles par le consommateur</td>
+</tr>
+<tr class="odd">
+<td>Recherche externe récente</td>
+<td>Tendances plus larges concernant le format, la santé, la réduction
+du sucre, les ingrédients naturels, les jus et les boissons
+pétillantes</td>
+</tr>
+</tbody>
+</table>
+<p>Les résultats de la CIIE sont particulièrement utiles car ils
+fournissent un retour commercial direct et pas uniquement des données
+générales sur les consommateurs. Toutefois, les commentaires individuels
+d'acheteurs ne sont pas statistiquement représentatifs de l'ensemble du
+marché chinois; les observations en magasin et les données externes
+servent donc à confirmer la direction générale des signaux.</p>
+<hr />
+<h2 id="3-retours-des-acheteurs-ciie--format-de-bouteille-et-prix">3.
+Retours des acheteurs CIIE : format de bouteille et prix</h2>
+<p>Le tableau de mise en relation comprend <strong>31 contacts
+professionnels</strong> dans les supermarchés, clubs-entrepôts,
+plateformes en ligne, e-commerce transfrontalier, plateformes d'achats
+d'entreprises publiques, supérettes et distribution.</p>
+<p>Parmi eux, environ <strong>14 contacts ont donné des préférences
+explicites concernant le format et/ou le prix de détail</strong>.</p>
+<p>Une tendance particulièrement forte se dégage :</p>
+<blockquote>
+<p><strong>Chaque acheteur/contact ayant donné une préférence explicite
+de format a mentionné un volume de 500 ml ou moins.</strong></p>
+</blockquote>
+<p>Seul un petit nombre a également évoqué des formats de 700-750 ml ou
+1 litre.</p>
+<h3 id="retours-représentatifs">Retours représentatifs</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Canal / acheteur</th>
+<th>Préférence indicative</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Wuxi Tianhui</td>
+<td>300-500 ml, RMB 3-20</td>
+</tr>
+<tr class="even">
+<td>Meituan Xiaoxiang</td>
+<td>375 ml, maximum autour de RMB 39,9</td>
+</tr>
+<tr class="odd">
+<td>Xinjiang Youhao</td>
+<td>Petits formats; sensible au prix</td>
+</tr>
+<tr class="even">
+<td>Wushang</td>
+<td>Petits formats; multipacks 330 ml</td>
+</tr>
+<tr class="odd">
+<td>Anhui Baida Hejiafu</td>
+<td>Petits formats, autour de RMB 10</td>
+</tr>
+<tr class="even">
+<td>Liqun</td>
+<td>Environ 300 ml / RMB 10</td>
+</tr>
+<tr class="odd">
+<td>Jingtong Global</td>
+<td>Canettes 330 ml sous RMB 10</td>
+</tr>
+<tr class="even">
+<td>Achats internes Baotou Steel</td>
+<td>Coffret 350 ml × 12, RMB 130 livraison comprise</td>
+</tr>
+<tr class="odd">
+<td>Aoteland</td>
+<td>330 ml autour de RMB 10; 750 ml sans alcool ≤ RMB 50</td>
+</tr>
+<tr class="even">
+<td>Harbin Zhongyanghong</td>
+<td>500 ml autour de RMB 40</td>
+</tr>
+<tr class="odd">
+<td>Yongcheng Jinboda</td>
+<td>300-450 ml RMB 29-39; 700 ml RMB 69-79</td>
+</tr>
+<tr class="even">
+<td>Lianhua</td>
+<td>375 ml ≤ RMB 20; 750 ml autour de RMB 60</td>
+</tr>
+<tr class="odd">
+<td>Hema</td>
+<td>250 ml sans alcool autour de RMB 7; 550 ml à partager; 750 ml RMB
+30-50</td>
+</tr>
+</tbody>
+</table>
+<p>Les chiffres varient fortement selon le canal et le positionnement,
+mais le <strong>centre de gravité de la consommation quotidienne se
+situe clairement sous 500 ml</strong>.</p>
+<p>Pour les circuits de masse, discount et supermarchés classiques, une
+zone d'environ <strong>RMB 7-20 pour 250-375 ml</strong> constitue une
+référence importante. Un positionnement importé ou premium peut
+justifier un prix supérieur, mais la sensibilité au prix augmente
+rapidement.</p>
+<p>Pour les formats de 700-750 ml, les commentaires des acheteurs
+indiquent généralement une plage d'environ <strong>RMB 30-60</strong>,
+tandis que RMB 69-79 semble plus réaliste dans un contexte de
+cadeau.</p>
+<p>Ces chiffres doivent être considérés comme <strong>des références de
+test de marché et non comme des prix de détail définitifs</strong>, car
+le coût rendu, les marges du distributeur et du détaillant ainsi que les
+coûts d'importation doivent encore être intégrés.</p>
+<hr />
+<h2 id="4-conclusions-des-visites-de-supermarchés">4. Conclusions des
+visites de supermarchés</h2>
+<h3 id="olé">Olé</h3>
+<p>Une observation particulièrement importante est qu'un produit
+similaire à Tradition était présenté dans le <strong>rayon des boissons
+alcoolisées</strong>.</p>
+<p>Cela confirme ce qui s'est produit à plusieurs reprises pendant la
+CIIE : lorsque les acheteurs et consommateurs voyaient la
+<strong>bouteille pétillante en verre de 750 ml</strong>, beaucoup
+supposaient d'abord qu'elle contenait de l'alcool.</p>
+<p>Il fallait ensuite leur expliquer qu'il s'agissait d'une
+<strong>boisson pétillante sans alcool</strong>.</p>
+<p>Cela montre que le problème ne vient pas seulement du manque de
+familiarité des consommateurs. La bouteille elle-même utilise des codes
+visuels fortement associés au vin ou au vin pétillant.</p>
+<p>Pour la Chine, il s'agit d'un enjeu important de positionnement.</p>
+<p>Un consommateur qui pense que le produit est alcoolisé peut :</p>
+<ul>
+<li>l'ignorer s'il cherche un jus;</li>
+<li>comparer son prix à celui du vin plutôt qu'à celui des boissons sans
+alcool;</li>
+<li>mal comprendre le moment et la façon de le consommer;</li>
+<li>ne pas percevoir son positionnement santé ou familial.</li>
+</ul>
+<p>L'emballage destiné au marché chinois doit donc communiquer
+immédiatement l'identité de <strong>boisson pétillante sans
+alcool</strong>, sans nécessiter l'explication d'un vendeur.</p>
+<h3 id="jiuguang">Jiuguang</h3>
+<p>Aucun produit vraiment comparable n'a été identifié pendant la visite
+de Jiuguang.</p>
+<p>Cela suggère que la boisson pétillante sans alcool en bouteille de
+750 ml reste un segment relativement spécialisé plutôt qu'un format
+universellement installé dans les supermarchés premium.</p>
+<h3 id="citysuper">CitySuper</h3>
+<p>CitySuper donne le signal opposé : on y a observé <strong>de
+nombreuses boissons pétillantes sans alcool similaires en 750
+ml</strong>.</p>
+<p>Cela confirme qu'un marché existe réellement pour ce format.</p>
+<p>Toutefois, le positionnement de CitySuper montre aussi ce que
+représente ce format :</p>
+<p><strong>premium + importé + partage / occasion</strong></p>
+<p>plutôt qu'une boisson quotidienne de grande consommation.</p>
+<p>CitySuper confirme donc l'intérêt de conserver Tradition 750 ml comme
+référence premium en Chine, sans contredire les retours d'acheteurs
+favorables aux petits formats pour une diffusion plus large.</p>
+<h3 id="sams-club-et-costco">Sam's Club et Costco</h3>
+<p>Les visites des clubs-entrepôts ont révélé une autre tendance
+importante.</p>
+<p>De nombreuses boissons mettaient en avant :</p>
+<ul>
+<li>des listes d'ingrédients relativement simples;</li>
+<li>moins d'additifs;</li>
+<li>des ingrédients fruités naturels;</li>
+<li>un positionnement axé sur la santé;</li>
+<li>des boissons à l'aubépine, à la grenade et au citron vert;</li>
+<li>dans certains cas, des durées de conservation relativement
+courtes.</li>
+</ul>
+<p>Le message important n'est pas qu'il faudrait volontairement
+raccourcir la durée de conservation.</p>
+<p>Cela montre plutôt que les consommateurs sont de plus en plus
+disposés à accepter des produits <strong>moins transformés ou formulés
+plus simplement lorsque la proposition santé/naturel est
+crédible</strong>.</p>
+<p>Cette orientation est très pertinente pour la stratégie produit.</p>
+<hr />
+<h2
+id="5-les-données-externes-confirment-les-observations-de-terrain">5.
+Les données externes confirment les observations de terrain</h2>
+<p>Les retours CIIE et les visites de magasins sont globalement
+cohérents avec les recherches récentes sur le marché chinois.</p>
+<h3 id="formats-plus-petits-et-plus-portables">Formats plus petits et
+plus portables</h3>
+<p>Une enquête chinoise de 2026 sur les boissons emballées indique que
+<strong>300-500 ml est la catégorie de format la plus préférée, avec 38
+%</strong>, contre 27 % pour 550-750 ml.</p>
+<p>Euromonitor indique également que l'emballage des boissons sans
+alcool en Chine évolue vers <strong>des formats plus petits, pratiques
+et individuels</strong>, reflétant la mobilité et le contrôle des
+portions.</p>
+<p>Cela confirme fortement les retours CIIE favorables à environ
+<strong>250-500 ml</strong>.</p>
+<h3 id="santé-sucre-et-formulations-plus-simples">Santé, sucre et
+formulations plus simples</h3>
+<p>La tendance chinoise vers des boissons perçues comme plus saines est
+désormais bien établie.</p>
+<p>L'USDA a indiqué que le marché chinois des boissons dépassait
+<strong>170 milliards USD en 2024</strong>, avec une demande de plus en
+plus orientée vers les produits à faible teneur en sucre et d'autres
+propositions santé. Surtout, le commerce hors ligne représentait encore
+environ <strong>90,6 % des ventes de boissons</strong>, ce qui rend les
+observations en supermarché particulièrement importantes.</p>
+<p>Les travaux 2026 de Mintel sur les boissons sans alcool en Chine
+montrent que les consommateurs évaluent de plus en plus <strong>la
+source du goût sucré, les ingrédients naturels, les procédés naturels et
+les qualités nutritionnelles</strong>, plutôt que de rechercher
+uniquement le « zéro sucre ». Les options naturelles et moins sucrées
+attirent particulièrement les consommateurs aux revenus plus élevés.</p>
+<p>Euromonitor indique aussi que le segment traditionnel des jus riches
+en sucre est remis en cause par la demande pour <strong>des jus plus
+simples et plus naturels</strong>, ce qui favorise l'attrait des jus 100
+% et NFC.</p>
+<p>Ces observations correspondent étroitement à ce qui a été vu chez
+Sam's Club et Costco.</p>
+<h3 id="les-boissons-pétillantes-restent-attractives">Les boissons
+pétillantes restent attractives</h3>
+<p>Les boissons pétillantes ne constituent clairement pas une catégorie
+marginale.</p>
+<p>Les données consommateurs de KPMG en Chine indiquent 30,8 % de
+préférence pour les jus / boissons aux légumes, 30,5 % pour les boissons
+gazeuses et 23,6 % pour l'eau pétillante.</p>
+<p>Mintel indique plus précisément que <strong>les boissons pétillantes
+contenant du jus de fruits gagnent une acceptation grand
+public</strong>, et que les ingrédients naturels ainsi que les bénéfices
+santé constituent des leviers importants d'attractivité.</p>
+<p>Le concept de boisson pétillante aux fruits est donc bien aligné avec
+le marché.</p>
+<p>Le problème concerne davantage <strong>le format, le positionnement
+et le prix</strong> que le concept pétillant lui-même.</p>
+<hr />
+<h2 id="6-principales-conclusions-du-marché">6. Principales conclusions
+du marché</h2>
+<h3
+id="conclusion-1--les-petits-formats-doivent-être-évalués-comme-format-principal-pour-la-chine">Conclusion
+1 — Les petits formats doivent être évalués comme format principal pour
+la Chine</h3>
+<p>Le signal le plus fort des entretiens acheteurs et des données
+externes est la préférence pour des emballages pratiques et
+individuels.</p>
+<p>Un format de <strong>250 ml, 330 ml ou 375 ml</strong> devrait donc
+être sérieusement étudié.</p>
+<p>Une version 330-375 ml semble particulièrement intéressante car elle
+pourrait :</p>
+<ul>
+<li>mieux correspondre aux habitudes de consommation chinoises;</li>
+<li>réduire le prix absolu;</li>
+<li>faciliter le premier essai;</li>
+<li>réduire la ressemblance avec une bouteille de vin;</li>
+<li>mieux fonctionner en proximité, e-commerce et consommation
+individuelle;</li>
+<li>convenir à des multipacks pour les clubs-entrepôts.</li>
+</ul>
+<p>Un format de 500-550 ml pourrait également servir de grande portion
+individuelle ou de petit format à partager.</p>
+<h3 id="conclusion-2--le-prix-doit-faciliter-lessai">Conclusion 2 — Le
+prix doit faciliter l'essai</h3>
+<p>La marque entre sur un marché où elle est encore peu connue.</p>
+<p>Le prix absolu du premier achat devient donc particulièrement
+important.</p>
+<p>Les retours CIIE suggèrent une zone intermédiaire masse/premium
+autour de :</p>
+<p><strong>250-375 ml : environ RMB 7-20</strong></p>
+<p>Un positionnement importé premium peut potentiellement justifier
+davantage, mais un petit format trop cher crée une barrière importante
+au premier essai.</p>
+<p>L'objectif initial devrait donc être :</p>
+<blockquote>
+<p><strong>Rendre le premier achat suffisamment accessible pour que le
+consommateur accepte d'essayer une boisson canadienne encore
+inconnue.</strong></p>
+</blockquote>
+<p>Une fois la notoriété développée, la marge de manœuvre pour un prix
+premium pourra augmenter.</p>
+<h3
+id="conclusion-3--le-750-ml-doit-rester-mais-son-rôle-doit-changer">Conclusion
+3 — Le 750 ml doit rester, mais son rôle doit changer</h3>
+<p>Les données ne suggèrent <strong>pas d'abandonner Tradition 750
+ml</strong>.</p>
+<p>Il existe clairement un marché pour ce format.</p>
+<p>CitySuper propose des produits comparables et l'acheteur de Metro a
+réagi positivement au format. Des échantillons ont déjà été envoyés à
+Metro.</p>
+<p>Le positionnement le plus cohérent pour 750 ml est :</p>
+<p><strong>supermarché premium + partage + repas + cadeau + occasion
+spéciale</strong></p>
+<p>plutôt que consommation individuelle quotidienne.</p>
+<p>D'après les retours CIIE, <strong>RMB 30-50</strong> constitue une
+zone de test importante pour de nombreux circuits, environ RMB 60
+pouvant fonctionner dans des environnements plus premium, et RMB 69-79
+étant plus pertinent pour les cadeaux.</p>
+<p>Le prix final dépendra du calcul du coût rendu.</p>
+<hr />
+<h2
+id="7-le-positionnement-produit-est-lenjeu-critique-pour-tradition">7.
+Le positionnement produit est l'enjeu critique pour Tradition</h2>
+<p>L'une des réactions qualitatives les plus importantes à la CIIE a été
+répétée :</p>
+<blockquote>
+<p><strong>« Est-ce de l'alcool ? »</strong></p>
+</blockquote>
+<p>Cette réaction venait aussi bien de visiteurs que d'acheteurs
+professionnels.</p>
+<p>L'observation faite chez Olé confirme exactement le même
+problème.</p>
+<p>La présentation destinée à la Chine doit donc rendre immédiatement
+visible la catégorie du produit.</p>
+<p>La face avant et la communication doivent clairement transmettre
+:</p>
+<p><strong>Sans alcool</strong><br />
+<strong>Boisson pétillante à la pomme / aux fruits</strong><br />
+<strong>Origine canadienne</strong></p>
+<p>La communication en chinois doit rendre ces messages visuellement
+très évidents.</p>
+<p>L'objectif est que le consommateur comprenne le produit <strong>en
+deux ou trois secondes</strong>.</p>
+<p>Si une explication humaine est nécessaire à chaque fois, l'emballage
+ne fait pas suffisamment le travail de vente.</p>
+<hr />
+<h2
+id="8-le--clean-label--peut-devenir-une-plateforme-de-positionnement-forte">8.
+Le « clean label » peut devenir une plateforme de positionnement
+forte</h2>
+<p>Les observations chez Sam's Club et Costco, les retours CIIE et les
+données externes indiquent des opportunités autour de :</p>
+<p><strong>ingrédients naturels + moins d'additifs inutiles + moins/pas
+de sucre ajouté + origine fruitière + provenance canadienne</strong></p>
+<p>Ce positionnement peut être plus différenciant que de simplement
+communiquer « pétillant ».</p>
+<p>Toutefois, les allégations marketing doivent correspondre à la
+formulation réelle de chaque référence.</p>
+<p>Des expressions telles que :</p>
+<p>« sans sucre ajouté »,<br />
+« sans conservateurs »,<br />
+« 100 % jus »,<br />
+« naturel »,<br />
+« sans additifs »</p>
+<p>ne doivent être utilisées que si la formulation et les règles
+chinoises d'étiquetage le permettent.</p>
+<p>Chaque produit doit donc être évalué individuellement au lieu
+d'appliquer les mêmes allégations aux 11 références.</p>
+<hr />
+<h2 id="9-architecture-produit-recommandée-pour-la-chine">9.
+Architecture produit recommandée pour la Chine</h2>
+<p>Les éléments disponibles suggèrent de ne pas imposer un seul format à
+tous les circuits.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Rôle produit</th>
+<th>Format suggéré</th>
+<th>Positionnement</th>
+<th>Prix de test indicatif</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Essai / quotidien</td>
+<td>250-375 ml</td>
+<td>Boisson fruitée pétillante canadienne, rafraîchissante et orientée
+santé</td>
+<td>RMB 7-20</td>
+</tr>
+<tr class="even">
+<td>Portion individuelle premium</td>
+<td>330-500 ml</td>
+<td>Importé / naturel / premium</td>
+<td>RMB 15-30+ selon le circuit</td>
+</tr>
+<tr class="odd">
+<td>Partage / premium</td>
+<td>Tradition 750 ml</td>
+<td>Table, occasion sociale, supermarché premium</td>
+<td>RMB 30-60</td>
+</tr>
+<tr class="even">
+<td>Cadeau</td>
+<td>700-750 ml ou coffret multibouteilles</td>
+<td>Cadeau premium canadien</td>
+<td>RMB 60+ selon configuration</td>
+</tr>
+<tr class="odd">
+<td>Club-entrepôt</td>
+<td>Petites bouteilles en multipack</td>
+<td>Valeur + santé + ingrédients simples</td>
+<td>À développer selon l'économie Sam's/Costco</td>
+</tr>
+</tbody>
+</table>
+<p>Ces plages sont <strong>des références de validation de marché, et
+non des recommandations de prix définitives</strong>.</p>
+<hr />
+<h2 id="10-implications-par-canal">10. Implications par canal</h2>
+<p><strong>Metro</strong> apparaît actuellement comme l'une des
+meilleures perspectives pour le format Tradition existant. L'intérêt de
+l'acheteur et l'envoi déjà effectué d'échantillons justifient un suivi
+actif.</p>
+<p><strong>Olé / China Resources Vanguard</strong> reste attractif grâce
+à sa clientèle premium orientée produits importés. Deux problèmes
+doivent néanmoins être résolus : le positionnement prix et la
+ressemblance actuelle avec une boisson alcoolisée.</p>
+<p><strong>CitySuper</strong> valide l'existence d'une catégorie premium
+750 ml et devrait faire l'objet d'un suivi détaillé sur les marques
+concurrentes, prix, parfums et emballages.</p>
+<p><strong>Sam's Club et Costco</strong> deviennent plus intéressants si
+le produit peut être positionné autour d'ingrédients simples, de
+naturalité, de santé et de valeur. À terme, un multipack de petits
+formats peut être plus adapté qu'une dépendance exclusive au 750 ml.</p>
+<p><strong>Hema, Lianhua et d'autres supermarchés premium grand
+public</strong> représentent une opportunité intermédiaire, mais leurs
+retours confirment également que des petits formats et des prix absolus
+plus bas élargiraient l'opportunité.</p>
+<p><strong>Les plateformes transfrontalières et en ligne</strong>
+peuvent servir de canaux supplémentaires de test, en particulier avant
+une expansion hors ligne à grande échelle, mais le problème de
+positionnement produit doit également y être résolu.</p>
+<hr />
+<h2
+id="11-si-la-bouteille-750-ml-et-létiquette-principale-actuelle-doivent-être-conservées">11.
+Si la bouteille 750 ml et l'étiquette principale actuelle doivent être
+conservées</h2>
+<p>Si la <strong>bouteille en verre de 750 ml et l'étiquette principale
+actuelle ne peuvent pas être modifiées</strong>, le produit peut tout de
+même être commercialisé en Chine. En revanche, il ne doit pas être
+présenté comme un jus quotidien ordinaire. La meilleure approche
+consiste à le positionner comme une <strong>boisson pétillante premium
+sans alcool destinée au partage, aux repas, aux célébrations et aux
+cadeaux</strong>.</p>
+<p>Le principal défi est la reconnaissance de la catégorie. Pendant la
+CIIE et lors des visites en magasin, l'apparence proche du vin a amené
+consommateurs et acheteurs à supposer qu'il y avait de l'alcool. Si
+l'étiquette principale reste inchangée, cette confusion doit être
+corrigée par l'environnement de vente et la communication
+d'accompagnement.</p>
+<h3
+id="111-transformer-lapparence-proche-du-vin-en-avantage-premium">11.1
+Transformer l'apparence proche du vin en avantage premium</h3>
+<p>La bouteille actuelle communique déjà :</p>
+<ul>
+<li>qualité premium;</li>
+<li>célébration;</li>
+<li>service à table;</li>
+<li>cadeau;</li>
+<li>partage;</li>
+<li>occasions sociales adultes.</li>
+</ul>
+<p>Au lieu d'essayer de faire fonctionner le 750 ml comme un jus
+quotidien, le positionnement recommandé est :</p>
+<blockquote>
+<p><strong>Une boisson pétillante aux fruits, sophistiquée et sans
+alcool, pour les repas, les réunions, les célébrations et les
+cadeaux.</strong></p>
+</blockquote>
+<p>Cela donne un rôle clair à la bouteille et la différencie des jus et
+sodas ordinaires.</p>
+<h3 id="112-rendre-le-message--sans-alcool--immédiatement-visible">11.2
+Rendre le message « sans alcool » immédiatement visible</h3>
+<p>Si l'étiquette frontale ne peut pas changer, la catégorie doit être
+clarifiée grâce à :</p>
+<ul>
+<li>une contre-étiquette chinoise / étiquette import conforme;</li>
+<li>des stop-rayons et étiquettes de tablette;</li>
+<li>des collerettes si autorisées;</li>
+<li>des cartes de présentation;</li>
+<li>des coffrets ou cartons extérieurs;</li>
+<li>les titres et images principales des fiches e-commerce;</li>
+<li>la signalétique de dégustation;</li>
+<li>les descriptions produit des détaillants.</li>
+</ul>
+<p>Le message consommateur doit rester simple : <strong>boisson
+pétillante aux fruits sans alcool</strong>, sous réserve de la
+dénomination chinoise juridiquement correcte pour chaque
+formulation.</p>
+<p>Le consommateur doit comprendre en quelques secondes que le produit
+est pétillant et sans alcool.</p>
+<h3 id="113-maîtriser-le-placement-en-rayon">11.3 Maîtriser le placement
+en rayon</h3>
+<p>Priorités de placement recommandées :</p>
+<ol type="1">
+<li>boissons premium importées sans alcool;</li>
+<li>jus pétillants / boissons pétillantes aux fruits;</li>
+<li>jus premium;</li>
+<li>boissons festives ou de célébration;</li>
+<li>boissons familiales à partager;</li>
+<li>présentations cadeaux saisonnières.</li>
+</ol>
+<p>Dans la mesure du possible, le produit ne devrait <strong>pas être
+placé au milieu du rayon alcool</strong>, car cela renforce la confusion
+observée chez Olé et pendant la CIIE.</p>
+<p>Si le détaillant exige un placement près du vin en raison de la forme
+de la bouteille, une communication « sans alcool » très visible devient
+indispensable.</p>
+<h3 id="114-se-concentrer-sur-les-occasions-de-partage">11.4 Se
+concentrer sur les occasions de partage</h3>
+<p>Le volume 750 ml se justifie beaucoup mieux lorsqu'il est présenté
+comme une bouteille à partager.</p>
+<p>Occasions recommandées :</p>
+<ul>
+<li>repas en famille;</li>
+<li>dîners entre amis;</li>
+<li>rassemblements de fêtes;</li>
+<li>soirées;</li>
+<li>célébrations;</li>
+<li>service en restaurant / à table;</li>
+<li>réceptions professionnelles;</li>
+<li>cadeaux premium;</li>
+<li>occasions où le consommateur souhaite une boisson festive sans
+alcool.</li>
+</ul>
+<p>Le format devient alors logique plutôt que surdimensionné.</p>
+<h3 id="115-utiliser-fortement-la-dégustation">11.5 Utiliser fortement
+la dégustation</h3>
+<p>La dégustation est particulièrement importante car le consommateur
+doit comprendre à la fois <strong>le goût</strong> et <strong>la
+catégorie du produit</strong>.</p>
+<p>Une phrase simple peut être utilisée :</p>
+<blockquote>
+<p><strong>Il s'agit d'une boisson pétillante canadienne aux fruits,
+sans alcool. Elle ressemble visuellement à un vin pétillant, mais ne
+contient pas d'alcool.</strong></p>
+</blockquote>
+<p>La dégustation est particulièrement adaptée aux supermarchés premium,
+salons, événements distributeurs, promotions de fêtes, restaurants et
+hôtels.</p>
+<h3
+id="116-utiliser-lemballage-secondaire-pour-expliquer-le-produit">11.6
+Utiliser l'emballage secondaire pour expliquer le produit</h3>
+<p>Si l'étiquette principale reste inchangée, l'emballage secondaire
+devient plus important.</p>
+<p>Un coffret, carton de présentation, fourreau ou collerette peut
+communiquer :</p>
+<ul>
+<li>sans alcool;</li>
+<li>boisson pétillante aux fruits;</li>
+<li>origine canadienne;</li>
+<li>parfum;</li>
+<li>occasion de consommation;</li>
+<li>allégations ingrédients / santé pertinentes.</li>
+</ul>
+<p>Un coffret de trois bouteilles peut être particulièrement adapté au
+positionnement premium et aux fêtes.</p>
+<h3 id="117-adopter-un-prix-premium-plutôt-quun-prix-de-masse">11.7
+Adopter un prix premium plutôt qu'un prix de masse</h3>
+<p>Le format 750 ml ne doit pas être forcé à concurrencer directement
+les boissons individuelles à RMB 7-20.</p>
+<p>Selon les retours CIIE, une plage initiale de test raisonnable est
+:</p>
+<p><strong>RMB 30-50 pour 750 ml</strong></p>
+<p>avec <strong>RMB 50-60</strong> potentiellement possible dans des
+circuits premium plus forts.</p>
+<p>Des points de test utiles pourraient être RMB 39,9, RMB 49,9 et RMB
+59,9.</p>
+<p>Ces montants doivent être considérés comme des prix de test, pas
+comme des recommandations fixes.</p>
+<h3 id="118-prioriser-les-circuits-adaptés-à-la-bouteille">11.8
+Prioriser les circuits adaptés à la bouteille</h3>
+<p>Circuits prioritaires :</p>
+<ul>
+<li>Metro;</li>
+<li>supermarchés premium de type CitySuper;</li>
+<li>magasins spécialisés en produits importés premium;</li>
+<li>hôtels et restaurants;</li>
+<li>cadeaux;</li>
+<li>promotions de fêtes et de célébration;</li>
+<li>certains canaux e-commerce;</li>
+<li>distributeurs spécialisés dans les boissons premium importées.</li>
+</ul>
+<p>Circuits plus difficiles : supérettes, supermarchés discount et lieux
+d'achat impulsif dominés par les boissons petites et bon marché.</p>
+<p>Le 750 ml doit donc être traité comme une <strong>référence premium
+sélective</strong>, et non comme le produit unique destiné à couvrir
+tous les circuits chinois.</p>
+<h3 id="119-message-recommandé-aux-acheteurs">11.9 Message recommandé
+aux acheteurs</h3>
+<p>Une explication commerciale concise pourrait être :</p>
+<blockquote>
+<p><strong>Le produit offre l'expérience visuelle et l'occasion sociale
+d'un vin pétillant, tout en étant une boisson pétillante aux fruits sans
+alcool, adaptée aux repas en famille, aux célébrations, aux cadeaux et
+aux consommateurs recherchant une option premium sans
+alcool.</strong></p>
+</blockquote>
+<p>Cette approche transforme directement l'apparence « vin » d'une
+faiblesse en avantage de positionnement.</p>
+<h3 id="1110-étiquetage-et-considérations-réglementaires">11.10
+Étiquetage et considérations réglementaires</h3>
+<p>Conserver l'étiquette principale actuelle ne supprime
+<strong>pas</strong> l'obligation d'avoir un étiquetage chinois conforme
+pour la vente commerciale.</p>
+<p>Les aliments préemballés importés vendus en Chine doivent respecter
+les exigences chinoises applicables en matière d'étiquetage. La nouvelle
+norme <strong>GB 7718-2025</strong> et les mesures chinoises actualisées
+de supervision et de gestion de l'étiquetage alimentaire entrent en
+vigueur le <strong>16 mars 2027</strong>. Comme la commercialisation
+peut se prolonger en 2027, il est prudent de vérifier dès maintenant
+l'étiquette chinoise par rapport aux nouvelles règles afin d'éviter une
+nouvelle refonte peu après le lancement.</p>
+<p>Dans la pratique, l'étiquette frontale actuelle peut potentiellement
+rester l'identité visuelle principale, tandis qu'une étiquette chinoise
+conforme et une communication secondaire clarifient la catégorie du
+produit. Le libellé final doit être vérifié en fonction de la
+formulation réelle et de la norme produit applicable avant
+impression.</p>
+<h3 id="1111-stratégie-750-ml-en-une-phrase">11.11 Stratégie 750 ml en
+une phrase</h3>
+<blockquote>
+<p><strong>Conserver la bouteille actuelle de 750 ml comme produit
+premium de partage et de célébration, mais l'entourer d'une
+communication très claire sur le caractère sans alcool, d'un bon
+placement en rayon, de dégustations actives, de circuits premium et d'un
+prix soigneusement testé.</strong></p>
+</blockquote>
+<hr />
+<h2 id="12-prochaine-étape-recommandée">12. Prochaine étape
+recommandée</h2>
+<p>Une décision majeure de lancement en Chine ne devrait pas être prise
+uniquement sur la base de la bouteille Tradition actuelle de 750 ml.</p>
+<p>La prochaine étape devrait être un test structuré opposant :</p>
+<p><strong>Tradition 750 ml actuelle</strong> à un <strong>concept plus
+petit de 250-375 ml</strong>, avec tests du prix, de la communication
+frontale, des allégations santé, des préférences de parfums et de
+l'intention d'achat.</p>
+<p>La réaction de Metro au format existant doit continuer à être suivie
+attentivement.</p>
+<p>Parallèlement, les concurrents observés chez <strong>CitySuper, Sam's
+Club, Costco et Olé</strong> devraient être documentés selon le format
+de bouteille, les ingrédients, la durée de conservation, le prix de
+détail, le pays d'origine et le positionnement.</p>
+<p>Cela permettra de passer d'un retour de marché général à une
+<strong>stratégie de références et de prix beaucoup plus précise pour la
+Chine</strong>.</p>
+<hr />
+<h2 id="conclusion">Conclusion</h2>
+<p>L'étude ne suggère pas que le concept produit soit inadapté à la
+Chine.</p>
+<p>Au contraire, <strong>les boissons pétillantes aux fruits, les
+ingrédients naturels, la réduction du sucre et les produits orientés
+santé sont cohérents avec les tendances actuelles de
+consommation</strong>.</p>
+<p>La question la plus importante est <strong>la façon dont le produit
+est conditionné et positionné pour la Chine</strong>.</p>
+<p>Les éléments disponibles indiquent :</p>
+<ul>
+<li><strong>Concept pétillant :</strong> positif.</li>
+<li><strong>Réaction au goût :</strong> positive.</li>
+<li><strong>Positionnement naturel / clean :</strong> attractif.</li>
+<li><strong>Origine canadienne :</strong> différenciation premium
+utile.</li>
+<li><strong>Bouteille 750 ml :</strong> viable, mais surtout comme
+format premium / partage.</li>
+<li><strong>Identité visuelle 750 ml :</strong> encore trop facilement
+confondue avec l'alcool.</li>
+<li><strong>Opportunité petits formats :</strong> forte.</li>
+<li><strong>Sensibilité au prix :</strong> importante.</li>
+</ul>
+<p>La stratégie la plus prometteuse n'est donc pas de remplacer
+entièrement Tradition, mais de construire un <strong>portefeuille
+spécifique au marché chinois</strong> dans lequel un format plus petit,
+clairement sans alcool et à prix compétitif stimule l'essai et le
+volume, tandis que Tradition 750 ml occupe un positionnement plus
+premium et davantage lié aux occasions.</p>
+<hr />
+<h2 id="idée-stratégique-clé">Idée stratégique clé</h2>
+<p>L'enseignement principal issu de la combinaison des trois sources est
+que <strong>la question n'est pas de savoir si les consommateurs chinois
+accepteront les boissons pétillantes aux fruits : ils les accepteront.
+La question est de savoir si l'emballage actuel de 750 ml, proche des
+codes du vin, communique le bon moment de consommation et la bonne
+proposition de valeur.</strong></p>
+</div><div class="footer">Translated website version · December 2026</div></div></body></html>
