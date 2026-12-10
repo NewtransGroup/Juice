@@ -46,3 +46,15 @@ body{background:var(--cream)}
 .channel-logo-panel img{display:block;width:100%;height:auto;margin:auto}
 @media(max-width:980px){.home-lineup-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:620px){.home-lineup-grid{grid-template-columns:repeat(2,1fr);padding:22px 14px;gap:24px 10px}.home-lineup-img{height:205px}.home-lineup-img img{max-height:190px}.home-lineup-name{font-size:.82rem}.channel-logo-panel{padding:16px 12px}}
+
+
+/* Vimeo embeds: preserve source quality and native aspect ratios */
+.vimeo-embed{position:relative;width:100%;background:#061f34;overflow:hidden}
+.vimeo-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.vimeo-embed--company{aspect-ratio:16/9}
+.vimeo-embed--cctv2{aspect-ratio:8/5}
+.vimeo-embed--portrait{aspect-ratio:17/30;max-width:430px;margin:0 auto}
+.news-video--portrait{background:#071521}
+.news-video--portrait .news-copy{background:#fff}
+.media-card .vimeo-embed{border-radius:inherit}
+@media(max-width:620px){.vimeo-embed--portrait{max-width:100%}}
