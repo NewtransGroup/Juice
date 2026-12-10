@@ -12,6 +12,7 @@
   document.querySelectorAll('[data-content-lang]').forEach(el=>{el.hidden=el.dataset.contentLang!==lang});
   syncReportFrame();
   renderProducts();
+  renderHomeLineup();
  }
 
  function syncReportFrame(){
@@ -29,6 +30,15 @@
  document.querySelectorAll('.nav-links a').forEach(a=>{if(location.pathname.endsWith(a.getAttribute('href'))||(location.pathname.endsWith('/')&&a.getAttribute('href')==='index.html'))a.classList.add('active')});
  let filter='all';
  function productName(p){return p[lang]||p.en}
+ function renderHomeLineup(){
+  const grid=document.querySelector('#homeLineupGrid'); if(!grid||!window.PRODUCTS)return;
+  grid.innerHTML='';
+  PRODUCTS.forEach(p=>{
+   const item=document.createElement('div'); item.className='home-lineup-item';
+   item.innerHTML=`<div class="home-lineup-img"><img loading="lazy" src="assets/images/products/${p.img}" alt="${productName(p)}"></div><div class="home-lineup-name">${productName(p)}</div>`;
+   grid.appendChild(item);
+  });
+ }
  function renderProducts(){
   const grid=document.querySelector('#productGrid'); if(!grid||!window.PRODUCTS)return;
   grid.innerHTML='';
